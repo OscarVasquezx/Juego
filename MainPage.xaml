@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="mathgamesss.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="25" Padding="30,0" VerticalOptions="Center" >
+            <Label Text="Match Game 19795372" x:Name="IblPrincipal" FontSize="Large" HorizontalOptions="Center" />
+
+            <!-- Timer Label -->
+            <Label Text="Tiempo: 00:00" x:Name="lblTimer" FontSize="Medium" HorizontalOptions="Center" 
+                   TextColor="Red" FontAttributes="Bold"/>
+
+            <Grid x:Name="Grid1">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                    <ColumnDefinition/>
+                </Grid.ColumnDefinitions>
+                <Grid.RowDefinitions>
+                    <RowDefinition/>
+                    <RowDefinition/>
+                    <RowDefinition/>33
+                    <RowDefinition/>
+                </Grid.RowDefinitions>
+                <!-- Fila 0 -->
+                <Button Text="?" FontSize="36" Grid.Row="0" Grid.Column="0" Clicked="Button_Clicked"/>  
+                <Button Text="?" FontSize="36" Grid.Row="0" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="0" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="0" Grid.Column="3" Clicked="Button_Clicked"/>
+                <!-- Fila 1 -->
+                <Button Text="?" FontSize="36" Grid.Row="1" Grid.Column="0" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="1" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="1" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="1" Grid.Column="3" Clicked="Button_Clicked"/>
+                <!-- Fila 2 -->
+                <Button Text="?" FontSize="36" Grid.Row="2" Grid.Column="0" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="2" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="2" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="2" Grid.Column="3" Clicked="Button_Clicked"/>
+                <!-- Fila 3 -->
+                <Button Text="?" FontSize="36" Grid.Row="3" Grid.Column="0" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="3" Grid.Column="1" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="3" Grid.Column="2" Clicked="Button_Clicked"/>
+                <Button Text="?" FontSize="36" Grid.Row="3" Grid.Column="3" Clicked="Button_Clicked"/>
+            </Grid>
+            <!-- Botón para reiniciar el juego -->
+            <Button Text="Juega de nuevo" x:Name="btnNuevoJuego" Clicked="NuevoJuego_Clicked" 
+                    BackgroundColor="Yellow" TextColor="Black" Margin="0,20,0,0"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
